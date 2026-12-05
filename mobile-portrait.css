@@ -53,12 +53,15 @@ body {
 	flex-direction: column;
 }
 
-.consonants {
-	width: 100%;
-}
-
+.consonants,
 .links {
-	width: 100%;
+	flex: 0 0 100%;          /* Forces each slide to stay full-width instead of shrinking */
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	scroll-snap-align: start;
+	scroll-snap-stop: always;
 }
 
 .window {
