@@ -37,6 +37,16 @@ body {
 
 .nav {
 	flex-direction: row;
+	-webkit-overflow-scrolling: touch; /* Smoother scrolling on iOS */
+	justify-content: flex-start;
+	align-items: center;
+	overflow-y: hidden;
+	overflow-x: auto; /* Only this area scrolls */
+	/* -- slide function snapping -- */
+	scroll-snap-type: x mandatory;
+	scroll-behavior: smooth;
+	overscroll-behavior-y: contain;
+	/* ----------------------------- */
 }
 
 .footer {
