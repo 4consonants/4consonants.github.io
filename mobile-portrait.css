@@ -28,8 +28,19 @@ body {
 	flex: 1; /* Splits all remaining vertical space equally */
 	width: 100%;
 	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
 	padding-top: calc(1rem + env(safe-area-inset-bottom, 0px));
 	padding-bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+}
+
+.nav {
+	flex-direction: row;
+}
+
+.footer {
+	flex-direction: column;
 }
 
 .window {
