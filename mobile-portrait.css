@@ -43,6 +43,14 @@ body {
 	flex-direction: column;
 }
 
+.4consonants {
+	width: 100%;
+}
+
+.links {
+	width: 100%;
+}
+
 .window {
 	height: 100vw;            /* Set your desired size (or use a responsive unit like 50vmin) */
 	width: 100%;
