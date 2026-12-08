@@ -1,7 +1,7 @@
 html {
 	scroll-behavior: smooth;
 	box-sizing: border-box;
-	background-color: rgba(255, 255, 255, 1);
+	background-color: rgba(0, 0, 0, 1);
 }
 
 *, *::before, *::after {
@@ -25,8 +25,8 @@ body {
 	flex-direction: column;
 	text-decoration: none;
 	font-family: sans-serif;
-	color: black;
-	background-color: rgba(255, 255, 255, 1);
+	color: white;
+	background-color: rgba(0, 0, 0, 1);
 }
 
 .nav,
@@ -39,7 +39,7 @@ body {
 	text-align: center;
 	padding-top: calc(1rem + env(safe-area-inset-bottom, 0px));
 	padding-bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
-	border: 1px solid rgba(0, 0, 0, 1);
+	border: 1px solid rgba(255, 255, 255, .5);
 }
 
 .nav {
@@ -139,7 +139,7 @@ p {
 }
 
 a {
-	color: #000000;
+	color: #F8F8FF;
 	text-decoration: underline;
 	text-underline-offset: 0.15em;
 }
