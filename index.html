@@ -12,7 +12,8 @@
   	<title>KYLE JAMES KIMBLLIN - 4CONSONANTS</title>
   </head>
   <body>
-    <div class="nav">
+	  
+    <div class="nav"> <!-- NAV BAR IS HERE -->
       <div class="consonants">
 		  <h1>4consonants</h1>
       </div>
@@ -24,10 +25,22 @@
 		  <a href="#text">Text</a>
       </div>
     </div>
-    <div class="window"> <!-- the primary window for all content -->
-      <div class="tile main"> <!-- profile landing photo -->
-        <img class="photo profile" src="profilepic.jpg">
+	  
+    <div class="window"> <!-- PRIMARY WINDOW IS HERE -->
+		
+      <div class="tile"> <!-- BLUESKY FEED -->
+		  <bsky-embed
+			  username="YOUR_HANDLE.bsky.social"
+			  mode="light"
+			  limit="20"
+			  load-more="true"
+			  link-target="_blank"
+			  link-image="true"
+			  disable-autoplay="true"
+			  custom-styles=".max-w-screen-sm { max-width: 100%; }"
+			  ></bsky-embed>
       </div>
+		
       <div class="carousel"> <!-- photography carousel -->
         <div class="tile photo">
           <img class="pic" src="photo1.jpg">
