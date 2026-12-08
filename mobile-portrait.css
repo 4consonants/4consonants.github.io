@@ -39,6 +39,7 @@ body {
 	text-align: center;
 	padding-top: calc(1rem + env(safe-area-inset-bottom, 0px));
 	padding-bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+	border: 1px solid rgba(0, 0, 0, 1);
 }
 
 .nav {
