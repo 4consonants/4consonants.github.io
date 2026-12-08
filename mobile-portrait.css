@@ -80,15 +80,15 @@ body {
 	flex-shrink: 0;          /* Prevents the square from getting squished on short screens */
 	-webkit-overflow-scrolling: touch; /* Smoother scrolling on iOS */
 	display: flex;
-	flex-direction: column;
+	flex-direction: row;
 	justify-content: flex-start;
 	align-items: center;
-	overflow-x: hidden;
-	overflow-y: auto; /* Only this area scrolls */
+	overflow-y: hidden;
+	overflow-x: auto; /* Only this area scrolls */
 	/* -- slide function snapping -- */
-	scroll-snap-type: y mandatory;
+	scroll-snap-type: x mandatory;
 	scroll-behavior: smooth;
-	overscroll-behavior-y: contain;
+	overscroll-behavior-x: contain;
 	/* ----------------------------- */
 }
 
@@ -103,7 +103,8 @@ body {
 	justify-content: center;
 	align-items: center;
 	text-align: center;
-	background-color: rgba(0, 0, 0, 1);
+	background-color: rgba(0, 0, 0, 0);
+	overflow-y: auto;
 }
 
 h1 {
