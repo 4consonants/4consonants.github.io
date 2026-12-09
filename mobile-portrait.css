@@ -29,7 +29,7 @@ body {
 	background-color: rgba(0, 0, 0, 1);
 }
 
-.nav,
+.header,
 .footer {
 	flex: 1; /* Splits all remaining vertical space equally */
 	width: 100%;
@@ -42,7 +42,7 @@ body {
 	border: 1px dotted rgba(255, 255, 255, .5);
 }
 
-.nav {
+.footer {
 	flex-direction: row;
 	-webkit-overflow-scrolling: touch; /* Smoother scrolling on iOS */
 	justify-content: flex-start;
@@ -56,7 +56,7 @@ body {
 	/* ----------------------------- */
 }
 
-.footer {
+.header {
 	flex-direction: column;
 }
 
