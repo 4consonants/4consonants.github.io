@@ -79,6 +79,10 @@ body {
 div.links a {
 	font-family: monospace;
 	color: #F8F8FF;
+	text-decoration: none;
+}
+
+div.links a.active {
 	text-decoration: underline;
 	text-underline-offset: 2em;
 	text-decoration-thickness: 4px;     /* Controls line weight */
