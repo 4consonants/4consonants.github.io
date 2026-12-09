@@ -78,6 +78,9 @@ body {
 
 div.links a {
 	font-family: monospace;
+	color: #F8F8FF;
+	text-decoration: underline;
+	text-underline-offset: 2em;
 }
 
 .window {
