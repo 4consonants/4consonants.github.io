@@ -76,6 +76,10 @@ body {
 	justify-content: space-evenly;
 }
 
+div.links a {
+	font-family: monospace;
+}
+
 .window {
 	height: 100vw;            /* Set your desired size (or use a responsive unit like 50vmin) */
 	width: 100vw;
