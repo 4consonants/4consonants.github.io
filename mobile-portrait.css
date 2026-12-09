@@ -72,9 +72,7 @@ body {
 }
 
 .links {
-	justify-content: space-around;
-	padding-left: 3em;
-	padding-right: 3em;
+	justify-content: space-evenly;
 }
 
 .window {
