@@ -83,6 +83,18 @@ div.links a {
 	height: 100%;
 }
 
+/** TEST OUT TO MAKE CLICKABLE AREA LARGER **/
+
+div.links a {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  /* Optional: add this if you also want horizontal centering */
+  justify-content: center;
+}
+
+/** ^DONE^ **/
+
 div.links a.active {
 	text-decoration: underline;
 	text-underline-offset: 2em;
