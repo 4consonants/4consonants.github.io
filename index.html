@@ -65,7 +65,7 @@
     <div class="footer"> 
 		
 		<div class="links"> <!-- NAV IS HERE -->
-			<a href="#feed">feed</a>
+			<a href="#feed" class="active">feed</a>
 			<a href="#photos">photos</a>
 			<a href="#shows">shows</a>
 			<a href="#music">music</a>
@@ -75,6 +75,36 @@
     </div>
 	  
 <script type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></script>
-	  
+
+<!-- THIS SCRIPT HANDLES UNDERLINING THE CORRECT LINK IN THE FOOTER NAV FOR EACH TILE IN THE PRIMARY WINDOW -->
+<script>
+const windowDiv = document.querySelector('.window');
+const tiles = document.querySelectorAll('.window .tile');
+const navLinks = document.querySelectorAll('.links a');
+
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      // Trigger once a tile covers at least 60% of .window
+      if (entry.isIntersecting) {
+        const activeId = entry.target.id;
+
+        navLinks.forEach((link) => {
+          const isMatch = link.getAttribute('href') === `#${activeId}`;
+          link.classList.toggle('active', isMatch);
+        });
+      }
+    });
+  },
+  {
+    root: windowDiv,
+    threshold: 0.6,
+  }
+);
+
+tiles.forEach((tile) => observer.observe(tile));
+</script>
+<!-- NAV UNDERLINING SCRIPT DONE -->
+
   </body>
 </html>
