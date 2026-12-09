@@ -73,24 +73,10 @@ body {
 
 .links {
 	flex-direction: row;
-	height: 100%;
-	display: flex;
-	align-items: center;
-}
-	
-	flex: 1;
-	height: 100%;
-	display: flex;
-	justify-content: center;
-	align-items: center;
+	justify-content: space-evenly;
 }
 
 div.links a {
-	flex: 1;
-	height: 100%;
-	display: flex;
-	justify-content: center;
-	align-items: center;
 	font-family: monospace;
 	color: #F8F8FF;
 	text-decoration: none;
