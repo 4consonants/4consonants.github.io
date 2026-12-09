@@ -72,8 +72,16 @@ body {
 }
 
 .links {
+	/** PREVIOUS VERSION OF LINK SPACING. CHANGED BECAUSE LINKS NEEDED TO OCCUPY MORE CLICKABLE SPACE --
 	flex-direcion: row;
 	justify-content: space-evenly;
+	**/
+	
+	flex: 1;
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
 }
 
 div.links a {
