@@ -57,7 +57,7 @@ body {
 }
 
 .footer {
-	flex-direction: column;
+	flex-direction: row;
 }
 
 .consonants,
