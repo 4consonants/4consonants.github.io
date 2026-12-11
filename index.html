@@ -126,18 +126,24 @@ tiles.forEach((tile) => observer.observe(tile));
         return;
       }
 
-      updates.forEach(post => {
+      updates.slice(0, 1).forEach(post => {
         const entry = document.createElement("article");
         const date = document.createElement("small");
         const lineBreak = document.createElement("br");
         const title = document.createElement("strong");
-        const body = document.createElement("p");
 
         date.textContent = new Date(post.created_at).toLocaleDateString();
         title.textContent = post.title;
-        body.textContent = post.body || "";
 
-        entry.append(date, lineBreak, title, body);
+        entry.append(date, lineBreak, title);
+
+		  // Only create a <p> tag if the issue actually has body text
+        if (post.body && post.body.trim()) {
+          const body = document.createElement("p");
+          body.textContent = post.body;
+          entry.append(body);
+        }
+		  
         feed.appendChild(entry);
       });
     })
