@@ -9,14 +9,14 @@
 		<link rel="stylesheet" href="mobile-portrait.css" /> <!-- Call for stylesheets -->
     <!-- <link rel="stylesheet" media="screen and (orientation: landscape)" href="css/jtb_desktop.css"/> -->
     <!-- <link rel="stylesheet" media="screen and (orientation: portrait)" href="css/jtb_mobile.css"/> -->
-  	<title>kyle james kimbllin</title>
+  	<title>k. james kimbllin</title>
   </head>
   <body>
 	  
     <div class="header"> <!-- HEADER IS HERE -->
 		
 		<div class="consonants">
-			<h1>STATUS</h1>
+			<div id="status-feed" class="status-feed">Loading updates...</div>
 		</div>
 		
 		<div class="consonants">
@@ -104,7 +104,46 @@ const observer = new IntersectionObserver(
 
 tiles.forEach((tile) => observer.observe(tile));
 </script>
-<!-- NAV UNDERLINING SCRIPT DONE -->
+<!-- ^NAV UNDERLINING SCRIPT^ DONE -->
+	  
+<!-- THIS SCRIPT ADDS GITHUB STATUS UPDATE FUNCTIONALITY -->
+<script>
+  const USER = "4consonants";
+  const REPO = "4consonants.github.io";
+  const LABEL = "status";
 
+  fetch(`https://api.github.com/repos/${USER}/${REPO}/issues?labels=${LABEL}&creator=${USER}&state=open&per_page=5`)
+    .then(res => res.json())
+    .then(items => {
+      const feed = document.getElementById("status-feed");
+      feed.textContent = "";
+
+      // GitHub's Issues API also returns pull requests, so filter them out
+      const updates = items.filter(item => !item.pull_request);
+      if (!updates.length) {
+        feed.textContent = "No status updates yet.";
+        return;
+      }
+
+      updates.forEach(post => {
+        const entry = document.createElement("article");
+        const date = document.createElement("small");
+        const lineBreak = document.createElement("br");
+        const title = document.createElement("strong");
+        const body = document.createElement("p");
+
+        date.textContent = new Date(post.created_at).toLocaleDateString();
+        title.textContent = post.title;
+        body.textContent = post.body || "";
+
+        entry.append(date, lineBreak, title, body);
+        feed.appendChild(entry);
+      });
+    })
+    .catch(() => {
+      document.getElementById("status-feed").textContent = "Could not load updates.";
+    });
+</script>
+<!-- ^^^^^^^^^^^^^^^^^^^^^^^^^^ -->	
   </body>
 </html>
