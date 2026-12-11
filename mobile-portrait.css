@@ -104,14 +104,14 @@ div.links a.active {
 }
 
 .status-header {
-	width: 50%;
+	width: 33%;
 	height: 100%;
 	margin: auto;
 }
 	
 
 .status-feed {
-	width: 50%;
+	width: 67%;
 	height: 100%;
 	-webkit-overflow-scrolling: touch; /* Smoother scrolling on iOS */
 	display: flex;
