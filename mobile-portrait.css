@@ -109,6 +109,8 @@ div.links a.active {
 	display: flex;
 	justify-content: center;
 	align-items: center;
+	font-family: monospace;
+	color: #F8F8FF;
 }
 	
 
@@ -121,6 +123,8 @@ div.links a.active {
 	align-items: center;
 	overflow-x: hidden;
 	overflow-y: hidden;
+	font-family: monospace;
+	color: #F8F8FF;
 }
 
 .window {
