@@ -106,7 +106,9 @@ div.links a.active {
 .status-header {
 	width: 33%;
 	height: 100%;
-	margin: auto;
+	display: flex;
+	justify-content: center;
+	align-items: center;
 }
 	
 
