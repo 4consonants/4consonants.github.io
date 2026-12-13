@@ -176,6 +176,11 @@ div.links a.active {
 	align-items: stretch;
 }
 
+.chattableiframe {
+	width: 100%;
+	height: 100%;
+}
+
 h1 {
 	/* clamp(minimum, fluid preference, maximum) */
 	font-size: clamp(.5rem, 1rem + 2vw, 1.4rem);
