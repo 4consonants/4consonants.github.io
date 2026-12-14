@@ -2,7 +2,7 @@
    Avoid manually setting height/width on those containers. */
 
 :root {
-  --notification-sfx: none;
+  --notification-sfx: https://4consonants.github.io/chatsfx96.mp3;
 }
 
 #background {
@@ -14,7 +14,6 @@
 #input {
    background: #242731;
   color: #ffffff;
-   margin: 0 6px 8px 6px;
 }
 
 /* Hide only the emoji button and popup tray; leave #input at Chattable's default */
