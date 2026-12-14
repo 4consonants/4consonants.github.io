@@ -1,0 +1,86 @@
+/* Chattable handles sizing of #background, #top_banner, and the input area automatically.
+   Avoid manually setting height/width on those containers. */
+
+:root {
+  --notification-sfx: none; /* Remove this line if you want the default ping sound */
+}
+
+#background {
+  background: #181a20;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #f1f3f5;
+}
+
+/* Optional: hide the Chattable header banner */
+#top_banner {
+  display: none;
+}
+
+/* Optional: hide the first-time tutorial popup */
+#shadow {
+  display: none;
+}
+
+/* Message bubbles */
+.allMessages {
+  background: #242731;
+  color: #f1f3f5;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 6px 8px;
+  font-size: 15px;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.sent {
+  background: #2b4c7e;
+}
+
+.senderInfo {
+  font-weight: 600;
+  font-size: 13px;
+  color: #9aa4b2;
+  margin-bottom: 2px;
+}
+
+#timestamp {
+  font-size: 11px;
+  color: #7d8590;
+}
+
+/* Prevent URLs and Markdown links inside messages from being clickable */
+.msgBody a {
+  pointer-events: none;
+  cursor: default;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Hide images pasted via Markdown while still allowing emojis */
+.msgBody img:not(.emoji) {
+  display: none;
+}
+
+/* Typing field (contenteditable div) — 16px prevents iOS auto-zoom */
+#input {
+  background: #242731;
+  color: #ffffff;
+  font-size: 16px;
+  border: 1px solid #353a47;
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+
+#input:empty::before {
+  content: "Type a message...";
+  color: #8b949e;
+}
+
+/* Keep settings button visible */
+#settings {
+  filter: invert(1);
+}
+
+/* Uncomment below if you also want to hide the emoji button */
+/* #emojiTrayToggle { display: none; } */
