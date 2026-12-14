@@ -5,6 +5,9 @@
   --notification-sfx: none; /* Remove this line if you want the default ping sound */
 }
 
+body {
+}
+
 #background {
   background: #181a20;
   font-family: system-ui, -apple-system, sans-serif;
@@ -66,10 +69,9 @@
 #input {
   background: #242731;
   color: #ffffff;
-  font-size: 16px;
-  border: 1px solid #353a47;
-  border-radius: 6px;
-  padding: 8px 10px;
+   box-sizing: border-box;
+  border: none;
+  outline: none;
 }
 
 #input:empty::before {
