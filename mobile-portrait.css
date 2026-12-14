@@ -186,6 +186,32 @@ div.links a.active {
 	overflow: hidden;
 }
 
+.pics {
+	display: flex;
+	flex-direction: column;
+	align-self: center;      /* Centers the square horizontally */
+	flex-shrink: 0;          /* Prevents the square from getting squished on short screens */
+	-webkit-overflow-scrolling: touch; /* Smoother scrolling on iOS */
+	justify-content: center;
+	align-items: flex-start;
+	overflow-x: hidden;
+	overflow-y: auto; /* Only this area scrolls */
+	/* -- slide function snapping -- */
+	scroll-snap-type: y mandatory;
+	scroll-behavior: smooth;
+	overscroll-behavior-y: contain;
+	/* ----------------------------- */
+}
+
+div.photo {
+	width: 100%;
+	height: 100%;
+}
+
+img.photo {
+	width: 100%;
+}
+
 h1 {
 	/* clamp(minimum, fluid preference, maximum) */
 	font-size: clamp(.5rem, 1rem + 2vw, 1.4rem);
