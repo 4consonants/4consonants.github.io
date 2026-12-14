@@ -73,7 +73,7 @@
 }
 
 #input:empty::before {
-  content: "Type a message...";
+  content: "Type a message - then hit Return or Enter";
   color: #8b949e;
 }
 
