@@ -211,10 +211,13 @@ div.photo {
 	scroll-snap-stop: always;
 	min-width: 0;            /* Overrides flexbox's default min-width: auto */
 	min-height: 0;           /* Overrides flexbox's default min-height: auto */
+	margin: 0;
+	padding: 0;
 }
 
 img.photo {
 	width: 100%;
+	margin: 0;
 }
 
 h1 {
