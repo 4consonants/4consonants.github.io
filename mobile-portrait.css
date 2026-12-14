@@ -220,6 +220,10 @@ img.photo {
 	margin: 0;
 }
 
+.dark-calendar {
+	filter: invert(0.9) hue-rotate(180deg) contrast(0.95);
+}
+
 .projects {
 	display: flex;
 	flex-direction: column;
