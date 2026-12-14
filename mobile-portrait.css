@@ -181,6 +181,9 @@ div.links a.active {
 	height: 100%;
 	border: none;
 	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
 }
 
 h1 {
