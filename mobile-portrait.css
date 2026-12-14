@@ -223,7 +223,7 @@ img.photo {
 .projects {
 	display: flex;
 	flex-direction: column;
-	align-content: space-around;
+	justify-content: space-around;
 }
 
 .projects a {
