@@ -2,42 +2,19 @@
    Avoid manually setting height/width on those containers. */
 
 :root {
-  --advanced-layout: true;
   --notification-sfx: none;
 }
 
-body {
-  background: #181a20;
-  margin: 0;
-  overflow: hidden;
-}
-
 #background {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 52px;
-  overflow-y: auto;
   background: #181a20;
   font-family: system-ui, -apple-system, sans-serif;
   color: #f1f3f5;
 }
 
-#input {
-  position: fixed;
-  left: 10px;
-  right: 54px;
-  bottom: 8px;
-  height: 36px;
-  padding: 7px 12px;
-  box-sizing: border-box;
-  background: #242731;
-  color: #ffffff;
-  border: 1px solid #353a47;
-  border-radius: 6px;
-  outline: none;
-  overflow-y: auto;
+/* Hide only the emoji button and popup tray; leave #input at Chattable's default */
+#emojiTrayToggle,
+#emojiTray {
+  display: none !important;
 }
 
 /* Optional: hide the Chattable header banner */
