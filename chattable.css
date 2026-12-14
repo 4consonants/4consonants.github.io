@@ -11,6 +11,11 @@
   color: #f1f3f5;
 }
 
+#input {
+   background: #242731;
+  color: #ffffff;
+}
+
 /* Hide only the emoji button and popup tray; leave #input at Chattable's default */
 #emojiTrayToggle,
 #emojiTray {
