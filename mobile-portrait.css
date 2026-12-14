@@ -227,6 +227,7 @@ img.photo {
 }
 
 .projects a {
+font-family: monospace;
   text-decoration: none;
 }
 
