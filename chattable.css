@@ -40,24 +40,6 @@ body {
   overflow-y: auto;
 }
 
-#emojiTrayToggle {
-  position: fixed;
-  right: 10px;
-  bottom: 8px;
-  width: 36px;
-  height: 36px;
-  margin: 0;
-  padding: 0;
-  border: none;
-  border-radius: 6px;
-  background-color: transparent;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: 22px 22px;
-  cursor: pointer;
-  filter: none;
-}
-
 /* Optional: hide the Chattable header banner */
 #top_banner {
   display: none;
@@ -120,4 +102,4 @@ body {
 }
 
 /* Uncomment below if you also want to hide the emoji button */
-/* #emojiTrayToggle { display: none; } */
+#emojiTrayToggle { display: none; }
