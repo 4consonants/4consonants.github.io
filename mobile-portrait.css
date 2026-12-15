@@ -241,6 +241,14 @@ img.photo {
 	justify-content: space-evenly;
 }
 
+.projects hr {
+  border: none;
+  width: 25%;
+  height: 1em;
+  background-color: #F8F8FF;
+}
+}
+
 .projects a {
 font-family: monospace;
   text-decoration: wavy underline;
