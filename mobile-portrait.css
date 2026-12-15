@@ -224,10 +224,6 @@ img.photo {
 	object-fit: cover; /* Fills the square cleanly without stretching */
 }
 
-.calendar {
-	padding: 1em;
-}
-
 .dark-calendar {
 	filter: invert(0.99) hue-rotate(180deg) contrast(0.99);
 }
