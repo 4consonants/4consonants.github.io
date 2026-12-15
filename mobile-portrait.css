@@ -194,8 +194,8 @@ div.links a.active {
 	align-self: center;      /* Centers the square horizontally */
 	flex-shrink: 0;          /* Prevents the square from getting squished on short screens */
 	-webkit-overflow-scrolling: touch; /* Smoother scrolling on iOS */
-	justify-content: center;
-	align-items: flex-start;
+	justify-content: flex-start;
+	align-items: center;
 	overflow-x: hidden;
 	overflow-y: auto; /* Only this area scrolls */
 	/* -- slide function snapping -- */
