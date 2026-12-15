@@ -188,6 +188,8 @@ div.links a.active {
 
 .pics {
 	display: flex;
+	width: 100%;
+	height: 100%;
 	flex-direction: column;
 	align-self: center;      /* Centers the square horizontally */
 	flex-shrink: 0;          /* Prevents the square from getting squished on short screens */
