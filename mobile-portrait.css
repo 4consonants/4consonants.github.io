@@ -244,7 +244,7 @@ img.photo {
 .projects hr {
   border: none;
   width: 25%;
-  height: .15em;
+  height: 2px;
   background-color: #F8F8FF;
 }
 
