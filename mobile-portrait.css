@@ -110,7 +110,7 @@ div.links a.active {
 }
 
 .status-header {
-	width: 33%;
+	flex: 0 0 auto;
 	height: 100%;
 	display: flex;
 	justify-content: center;
@@ -121,7 +121,8 @@ div.links a.active {
 	
 
 .status-feed {
-	width: 67%;
+	flex: 1;        /* grow to take all remaining space */
+  min-width: 0;   /* prevents long content from pushing past the parent width */
 	height: 100%;
 	display: flex;
 	flex-direction: column;
