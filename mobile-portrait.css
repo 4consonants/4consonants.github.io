@@ -220,6 +220,8 @@ div.photo {
 img.photo {
 	width: 100%;
 	margin: 0;
+	display: block;    /* Eliminates the 3-4px inline baseline gap */
+	object-fit: cover; /* Fills the square cleanly without stretching */
 }
 
 .dark-calendar {
