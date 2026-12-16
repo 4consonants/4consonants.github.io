@@ -115,7 +115,7 @@ div.links a.active {
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	padding: 0px 2em;
+	padding: 0px 1.5em;
 	font-family: monospace;
 	color: #F8F8FF;
 }
