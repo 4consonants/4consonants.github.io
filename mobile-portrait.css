@@ -275,10 +275,10 @@ font-family: monospace;
 		filter: blur(0);
   }
 	20% {
-		filter: blur(2em);
+		filter: blur(.666em);
 	}
 	40% {
-		filter: blur(1em);
+		filter: blur(.333em);
 	}
 		
   50% {
@@ -286,11 +286,11 @@ font-family: monospace;
 	filter: blur(0);
   }
 	60% {
-		filter: blur(3em);
+		filter: blur(1em);
 	}
 
 	80% {
-		filter: blur(1em);
+		filter: blur(.333em);
 	}
 	
   100% {
