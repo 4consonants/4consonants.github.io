@@ -276,27 +276,27 @@ font-family: monospace;
 		filter: blur(0);
   }
 	20% {
-		filter: blur(.25em);
+		filter: blur(1px);
 	}
 	33% {
-		rotate: 5deg;
+		rotate: 1deg;
 	}
 	40% {
-		filter: blur(.0em);
+		filter: blur(0);
 	}
 		
   50% {
     border-radius: 30% 20%;
-	filter: blur(.25em);
+	  filter: blur(1px);
   }
 	60% {
 		filter: blur(0);
 	}
 	66% {
-		rotate: -5deg;
+		rotate: -1deg;
 	}
 	80% {
-		filter: blur(.25em);
+		filter: blur(1px);
 	}
 	
   100% {
