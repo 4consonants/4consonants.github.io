@@ -264,6 +264,7 @@ font-family: monospace;
 	border: dotted;
 	border-color: black;
 	border-radius: 20% 30%;
+	rotate: 0deg;
 	filter: blur(0);
 	/* ANIMATION STUFF */
 	animation: morph 1s linear infinite normal;
@@ -275,27 +276,33 @@ font-family: monospace;
 		filter: blur(0);
   }
 	20% {
-		filter: blur(.666em);
+		filter: blur(.25em);
+	}
+	33% {
+		rotate: 5deg;
 	}
 	40% {
-		filter: blur(.333em);
+		filter: blur(.0em);
 	}
 		
   50% {
     border-radius: 30% 20%;
-	filter: blur(0);
+	filter: blur(.25em);
   }
 	60% {
-		filter: blur(1em);
+		filter: blur(0);
 	}
-
+	66% {
+		rotate: -5deg;
+	}
 	80% {
-		filter: blur(.333em);
+		filter: blur(.25em);
 	}
 	
   100% {
     border-radius: 20% 30%;
 	  filter: blur(0);
+	  rotate: 0deg;
   }
 }
 
