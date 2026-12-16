@@ -264,6 +264,7 @@ font-family: monospace;
 	border: dotted;
 	border-color: black;
 	border-radius: 20% 30%;
+	filter: blur(0);
 	/* ANIMATION STUFF */
 	animation: morph 1s linear infinite normal;
 }
@@ -271,12 +272,30 @@ font-family: monospace;
 @keyframes morph {
 	0% {
     border-radius: 20% 30%;
+		filter: blur(0);
   }
+	20% {
+		filter: blur(2em);
+	}
+	40% {
+		filter: blur(1em);
+	}
+		
   50% {
     border-radius: 30% 20%;
+	filter: blur(0);
   }
+	60% {
+		filter: blur(3em);
+	}
+
+	80% {
+		filter: blur(1em);
+	}
+	
   100% {
     border-radius: 20% 30%;
+	  filter: blur(0);
   }
 }
 
