@@ -67,24 +67,9 @@
       </div>
 
 	<div class="tile pics" id="pics"> <!-- PHOTO CAROUSEL -->
-        <div class="photo">
-			<img class="photo" src="photo/1.webp">
-		</div>
-		<div class="photo">
-			<img class="photo" src="photo/2.webp">
-		</div>
-		  <div class="photo">
-			<img class="photo" src="photo/3.webp">
-		</div>
-		  <div class="photo">
-			<img class="photo" src="photo/4.webp">
-		</div>
-		  <div class="photo">
-			<img class="photo" src="photo/5.webp">
-		</div>
-		  <div class="photo">
-			<img class="photo" src="photo/6.webp">
-		</div>
+		<noscript>
+			test
+		</noscript>
 	</div> <!-- PHOTO CAROUSEL END -->
 		
       <div class="tile chat" id="chat"> <!-- CHAT ROOM -->
@@ -182,5 +167,58 @@ tiles.forEach((tile) => observer.observe(tile));
     });
 </script>
 <!-- ^^^^^^^^^^^^^^^^^^^^^^^^^^ -->	
+	  
+<!-- RANDOM PHOTO LOGIC -->
+<script>
+  // 1. Set how many photos to display (change this to any number)
+  const DISPLAY_COUNT = 5;
+
+  // 2. Add or remove photos freely—the script adjusts to any array length
+  const photos = [
+    { src: "photo/1.webp", alt: "film photograph" },
+    { src: "photo/2.webp", alt: "film photograph" },
+    { src: "photo/3.webp", alt: "film photograph" },
+    { src: "photo/4.webp", alt: "film photograph" },
+    { src: "photo/5.webp", alt: "film photograph" },
+    { src: "photo/6.webp", alt: "film photograph" },
+  ];
+
+  function renderRandomPhotos(photoList, count, containerId) {
+    const pics = document.getElementById(containerId);
+    if (!pics) return;
+
+    // Clamp count between 0 and the total number of available photos
+    const safeCount = Math.max(0, Math.min(count, photoList.length));
+
+    // Copy the array so the original list stays intact if re-shuffled later
+    const pool = [...photoList];
+
+    // Partial Fisher-Yates shuffle: stops once enough random picks are chosen
+    for (let i = 0; i < safeCount; i++) {
+      const j = i + Math.floor(Math.random() * (pool.length - i));
+      [pool[i], pool[j]] = [pool[j], pool[i]];
+    }
+
+    const fragment = document.createDocumentFragment();
+
+    for (const photo of pool.slice(0, safeCount)) {
+      const wrapper = document.createElement("div");
+      wrapper.className = "photo";
+
+      const img = document.createElement("img");
+      img.src = photo.src;
+      img.alt = photo.alt;
+      img.loading = "lazy";
+
+      wrapper.appendChild(img);
+      fragment.appendChild(wrapper);
+    }
+
+    pics.replaceChildren(fragment);
+  }
+
+  renderRandomPhotos(photos, DISPLAY_COUNT, "pics");
+</script>
+<!-- ^^^^ RANDOM PHOTO LOGIC -->
   </body>
 </html>
