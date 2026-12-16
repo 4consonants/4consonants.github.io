@@ -269,6 +269,7 @@ font-family: monospace;
 	border-color: black;
 	border-radius: 20% 30%;
 	rotate: 0deg;
+	padding: 2px;
 	/* ANIMATION STUFF */
 	animation: morph 1s linear infinite normal;
 }
