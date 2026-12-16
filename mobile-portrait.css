@@ -118,6 +118,7 @@ div.links a.active {
 
 .status-header {
 	flex: 0 0 auto;
+	min-width: 20%;
 	height: 100%;
 	display: flex;
 	justify-content: center;
@@ -136,6 +137,7 @@ div.links a.active {
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
+	padding: 0px 1.25em;
 	overflow-x: hidden;
 	overflow-y: hidden;
 	font-family: monospace;
